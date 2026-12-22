@@ -1,0 +1,21 @@
+# React
+node_modules/
+build/
+
+# Spring Boot
+target/
+*.class
+
+# Environment files
+.env
+.env.*
+
+# IDE files
+.project
+.classpath
+.settings/
+.idea/
+.vscode/
+
+# Logs
+*.log
